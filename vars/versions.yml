@@ -72,8 +72,8 @@ github_tools:
     dest: user
     brew: git-delta
   - name: zoxide
-    version: "0.10.0"
-    sha256: "2d93385b99f3e82cf2701609a1bffcad863fbeb75aa3fe7eb6be4d29be68b1ae"
+    version: "0.11.0"
+    sha256: "566b8401ac2bf1bb8e3c7f823fc7061624b86ad330862ba99bcebd478dce19b0"
     url: "https://github.com/ajeetdsouza/zoxide/releases/download/v{version}/zoxide-{version}-x86_64-unknown-linux-musl.tar.gz"
     type: archive
     dest: user
@@ -86,8 +86,8 @@ github_tools:
     dest: user
     auto: true
   - name: dust
-    version: "1.2.6"
-    sha256: "14f788707aad217667f6812cf1a9639bf5c861a2ee815d486cffc36051f5e759"
+    version: "1.2.8"
+    sha256: "e727d3c1d7891038a14443657c09586fa33ad77757816709129b0b06cd165c02"
     url: "https://github.com/bootandy/dust/releases/download/v{version}/dust-v{version}-x86_64-unknown-linux-gnu.tar.gz"
     type: archive
     dest: user
@@ -107,8 +107,8 @@ github_tools:
     dest: user
     binaries: [yazi, ya]
   - name: glow
-    version: "3.0.0"
-    sha256: "13e05e4b2acc18d2aee44291aefe6325b077ec321b631a0cfa780e8e3bc33f78"
+    version: "3.1.0"
+    sha256: "cd7d25a9dda31e658b543b22628838f84fb4752d531ddbef882c3ef8133096d7"
     url: "https://github.com/charmbracelet/glow/releases/download/v{version}/glow_{version}_Linux_x86_64.tar.gz"
     type: archive
     dest: user
@@ -124,13 +124,13 @@ github_tools:
   # the `packages` role installs it via Homebrew (brew name == "gh"); on dnf
   # hosts the upstream tarball is used instead (no dpkg-deb — D018).
   - name: gh
-    version: "2.103.2"
-    sha256: "30463d8e1fdce73f178f76b0082b7ab0657b0740b87274890e831def647ca979"
+    version: "2.106.1"
+    sha256: "a59bff59fb9652db1047e4574d0cdfb8be907fbc46921edea60555b3a43abcf8"
     url: "https://github.com/cli/cli/releases/download/v{version}/gh_{version}_linux_amd64.deb"
     type: deb
     alt:
       url: "https://github.com/cli/cli/releases/download/v{version}/gh_{version}_linux_amd64.tar.gz"
-      sha256: "62ccf747115ddc61237efffdde66a3c8f70ba249433dc64f70801089b59c59c8"
+      sha256: "1bbab1a7006c882dcfb729ea48dd592958b0a681b38da26692018f941955266d"
       type: archive
     dest: user
     brew: gh
